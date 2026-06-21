@@ -1,0 +1,12 @@
+# Ignore Icarus Verilog compiled binaries
+*.vvp
+
+# Ignore Simulation Waveform Data Dumps
+*.vcd
+
+# Ignore OS-generated files (Windows/Mac)
+Thumbs.db
+.DS_Store
+
+# Ignore VS Code workspace settings
+.vscode/
